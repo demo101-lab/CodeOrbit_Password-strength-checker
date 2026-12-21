@@ -1,72 +1,118 @@
-# 🔐 Password Strength Checker
+# 🔐 Password Strength Checker using Python
 
 ## 📌 About the Project
-The Password Strength Checker is a simple Python project that checks whether a password is Strong, Medium, or Weak based on different security conditions.
 
-It checks password length, uppercase letters, lowercase letters, numbers, and special characters. It also provides suggestions to help users improve weak passwords.
+The **Password Strength Checker** is a beginner-friendly Python project that checks whether a password is Strong, Medium, or Weak based on five security conditions.
 
-## 🎯 Features
-- Checks password length (minimum 8 characters).
-- Detects uppercase letters (A-Z).
-- Detects lowercase letters (a-z).
-- Checks numbers (0-9).
-- Checks special characters (@, #, $, etc.).
-- Calculates a password strength score out of 5.
-- Displays improvement suggestions for weak passwords.
+The program analyzes the password and provides suggestions to improve its strength if any security requirements are missing.
+
+## 🎯 Objectives
+
+- Check the length of a password.
+- Identify uppercase and lowercase letters.
+- Check whether numbers are included.
+- Detect special characters.
+- Calculate password strength using a scoring system.
+- Display suggestions to improve weak passwords.
+
+## ✨ Features
+
+- **Length Checking:** Checks whether the password contains at least 8 characters.
+- **Uppercase Checking:** Detects capital letters (A-Z).
+- **Lowercase Checking:** Detects small letters (a-z).
+- **Number Checking:** Checks for digits (0-9).
+- **Special Character Checking:** Detects symbols such as @, #, $, and %.
+- **Strength Score:** Calculates a score out of 5.
+- **Improvement Suggestions:** Displays messages explaining how to improve a weak password.
 
 ## 🛠️ Technologies Used
+
 - Python 3
-- Basic String Operations
+- String Operations
 - Conditional Statements (if-else)
 - Loops
-- Built-in Python Functions
+- Built-in Functions
 
 ## 📂 Project Structure
 
 ```text
-Password-Strength-Checker/
+CodeOrbit_Password-strength-checker/
 │
-├── password_checker.py
+├── password.py
 └── README.md
 ```
 
 ## 🚀 How to Run the Project
 
-**Step 1:** Clone this repository.
+### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Password-Strength-Checker.git
+git clone https://github.com/demo101-lab/CodeOrbit_Password-strength-checker.git
 ```
 
-**Step 2:** Open the project folder.
+### Step 2: Open the Project Folder
 
 ```bash
-cd Password-Strength-Checker
+cd CodeOrbit_Password-strength-checker
 ```
 
-**Step 3:** Run the Python program.
+### Step 3: Run the Python Program
 
 ```bash
-python password_checker.py
+python password.py
 ```
 
-## 💻 Sample Output
+## 💻 Sample Input and Output
 
+### Example 1: Strong Password
+
+**Input:**
 ```text
 Enter your password: Hello@123
+```
 
+**Output:**
+```text
 Password Strength:
 Strong Password!
 Score: 5 / 5
 ```
 
-### Example Password Results
+### Example 2: Medium Password
 
-| Password | Strength |
-|---|---|
-| hello | Weak |
-| hello123 | Medium |
-| Hello@123 | Strong |
+**Input:**
+```text
+Enter your password: hello123
+```
+
+**Output:**
+```text
+Improve: Add an uppercase letter (A-Z).
+Improve: Add a special character (@, #, $).
+
+Password Strength:
+Medium Password!
+Score: 3 / 5
+```
+
+### Example 3: Weak Password
+
+**Input:**
+```text
+Enter your password: hello
+```
+
+**Output:**
+```text
+Improve: Use at least 8 characters.
+Improve: Add an uppercase letter (A-Z).
+Improve: Add a number (0-9).
+Improve: Add a special character (@, #, $).
+
+Password Strength:
+Weak Password!
+Score: 1 / 5
+```
 
 ## 📊 Password Checking Criteria
 
@@ -78,33 +124,42 @@ Score: 5 / 5
 | Numbers | At least one digit |
 | Special Characters | At least one symbol |
 
-### Password Strength Levels
+## 📈 Password Strength Levels
 
-- **Strong:** Score = 5
-- **Medium:** Score = 3 or 4
-- **Weak:** Score = 0, 1 or 2
+| Score | Password Strength |
+|---|---|
+| 5/5 | Strong |
+| 3–4/5 | Medium |
+| 0–2/5 | Weak |
 
-## 📚 What I Learned
-Through this project, I learned:
-- How to take user input using `input()`.
-- How to use conditional statements.
-- How to check string characters using `isupper()`, `islower()`, and `isdigit()`.
-- How to use `any()` to check conditions.
-- How to calculate scores using variables.
-- How to build a basic Python project.
+## 📚 Python Concepts Used
+
+- `input()` – Takes password input from the user.
+- `len()` – Counts the number of characters.
+- `if-else` – Checks password conditions.
+- `any()` – Checks whether at least one character satisfies a condition.
+- `isupper()` – Checks uppercase letters.
+- `islower()` – Checks lowercase letters.
+- `isdigit()` – Checks numeric digits.
+- `isalnum()` – Identifies special characters using character checks.
+- `score += 1` – Increases the password strength score.
 
 ## 🔮 Future Improvements
+
 - Add a graphical user interface (GUI).
-- Check password strength using more advanced security rules.
-- Detect commonly used and compromised passwords.
 - Add password generation functionality.
+- Detect commonly used passwords.
+- Improve password security analysis.
+- Add more advanced password validation rules.
 
 ## ⚠️ Disclaimer
-This is a beginner-level educational project. It checks basic password composition rules and does not guarantee that a password is secure against guessing, reuse, or data breaches.
+
+This project is developed for educational purposes. It checks basic password composition rules and does not guarantee protection against password guessing, reuse, or data breaches.
 
 ## 👨‍💻 Author
-Created as a beginner Python project to practice programming fundamentals.
+
+Created as a beginner-friendly Python project to practice programming fundamentals.
 
 ---
 
-⭐ If you find this project useful, consider giving the repository a star!
+⭐ If you find this project useful, consider giving this repository a star!
